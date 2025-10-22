@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta name="description" content="Curriculum Vitae de Harkaitz Imaz Vilas">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>CURRICULUM VITAE</title>
+        <!-- Usamos estilos en este mismo archivo como otro ejemplo -->
+        <style>
+            small {
+                color:darkred;
+                font-weight: bolder;
+            }
+        </style>
+        <!-- Cargamos el archivo CSS -->
+        <link rel="stylesheet" href="css/curriculum.css">
+    </head>
+    <!-- Se cambia el gradiente de fondo establecido en el archivo CSS -->
+    <body >
+        <!-- Carga el audio, visualiza los controles y comienza a reproducir la musica. Algunos navegadores tienen bloqueado el comienzo automatico por ejemplo Chrome-->
+        <audio autoplay controls loop>
+            <source src="sounds/sonido.mp3" type="audio/mpeg"> Tu navegador no soporta el elemento de audio.
+        </audio>
+        <h1>CURRICULUM VITAE</h1>
+        <img src="img/Foto.JPG" alt="Foto personal">
+        <!-- Convierto el contenedor a block y centro el contenido uniendo el h2 y la lista-->
+        <div class="recuadro">
+            <h2 id="datos">DATOS PERSONALES</h2>
+            <!-- Lista con puntos -->
+            <ul style="text-align: left;">
+                <li><span class="negrita">Nombre: </span>Harkaitz</li>
+                <li><span class="negrita">Apellidos: </span>Imaz Vilas</li>
+                <li><span class="negrita">Dirección: </span>Errekatxiki 19</li>
+                <li><span class="negrita">Teléfono: </span>651108009</li>
+                <li><span class="negrita">E-mail: </span>aimaz@birt.eus</li>
+            </ul>
+        </div>
+        <!-- Uso de dos clases para dar formato y lo junto en un div el h2 con la lista -->
+        <div class="recuadro verde">
+        <h2><u>CONOCE MÁS SOBRE MI</u></h2>
+            <!-- Lista ordenada -->
+            <ol style="text-align: left;">
+                <li><a href="laboral.html">Experiencia laboral</a></li>
+                <li><a href="academica.html">Experiencia academica</a></li>
+                <li><a href="aficiones.html">Aficiones</a></li>
+            </ol>
+        </div>
+
+        <div style="text-align: center;">
+            <small>© Harkaitz Imaz</small>
+            <small>Web actualizada el 2 de octubre de 2025</small>
+        </div>
+    </body>
+</html>

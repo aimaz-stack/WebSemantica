@@ -1,0 +1,432 @@
+/* TODAS LAS PAGINAS */
+
+html {  
+    color:black;                  /* Establece el color de texto base a negro */
+}  
+
+body {  /* Estilos para el selector body */
+    display: flex;  /* Cómo se muestra el elemento (bloque, flex, etc.) */
+    flex-direction: column;  /* Dirección de los elementos en flex (fila o columna) */
+    font: normal medium 'Gill Sans','Gill Sans MT','Goudy Bookletter 1911','Linux Libertine O','Liberation Serif',Candara,serif;  /* Atajo para familia, estilo y tamaño de letra */
+    width: auto;                    /* Ancho automático */
+    line-height: 25px;              /* Altura de línea */
+    padding: 20px;                  /* Relleno alrededor del contenido */
+}  
+
+#header {  /* Estilos para el selector header */
+    display: flex;                  /* Habilita Flexbox */
+    flex-direction: column;         /* Dirección de los elementos en flex (fila o columna) */
+    justify-content: center;        /* Centra el contenido horizontalmente */
+    align-items: center;            /* Centra el contenido verticalmente */
+    flex-direction: column;         /* Organiza los elementos en una columna */
+    background-image: url('../img/fondo_libros.jpg');   /* Imagen de fondo */
+    width: 97%;                    /* Ancho del encabezado */
+    padding-bottom: 20px;           /* Relleno inferior */
+    border-radius: 50px;            /* Esquinas redondeadas */
+    position: fixed;                /* Lo deja fijo */
+    height: 120px;                  /* Fija la altura del header */
+}
+
+#nav {  /* Estilos para el id #nav */
+    display: flex;                  /* Cómo se muestra el elemento (bloque, flex, etc.) */
+    justify-content: center;        /* Alinea el contenido en el eje principal */
+    align-items: center;            /* Alinea el contenido en el eje cruzado */
+
+}  
+
+.titulo {  /* Estilos para la clase .titulo */
+    display: flex;                  /* Habilita Flexbox */
+    font-size: 3em;                 /* Tamaño del texto */
+    margin: 20px;                   /* Márgenes exteriores */
+    padding: 6px;                   /* Relleno interior */
+    min-width: 15%;                 /* Ancho mínimo*/
+    height: 50px;                   /* Altura */
+    background-color: beige;      /* Color de fondo */
+    color: black;                 /* Color de texto */
+    border: solid 3px black;      /* Borde sólido negro */
+    border-radius: 50px;            /* Esquinas muy redondeadas */
+    justify-content: center;        /* Centra el contenido horizontalmente */
+    align-items: center;            /* Centra el contenido verticalmente */
+}  
+.boton {  /* Estilos para la clase .boton */
+    flex-wrap: wrap;                /* Permite que los elementos salten a otra línea */
+    background-color: rgb(255, 255, 255); /* Fondo blanco */
+    color: black;                 /* Texto negro */
+    border: 2px solid rgb(0, 0, 0);     /* Borde negro */
+    border-radius: 5px;             /* Esquinas redondeadas */
+    cursor: pointer;                /* Cambia la flecha por una mano */
+    transition: 0.3s;               /* Transición lenta para efectos */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;   /* Familia de fuente */
+    font-size: 1.5em;               /* Tamaño de fuente grande */
+    padding: 10px;                  /* Relleno interior */
+    margin: 0 30px 0 30px;          /* Margen horizontal */
+}  
+
+.boton:hover {  /* Estilos para la clase .boton:hover */
+    background-color: rgb(213, 185, 240);   /* Color de fondo al pasar el ratón */
+    transform: scale(1.05);         /* Efecto de zoom ligero al pasar el ratón */
+}  
+
+.boton.activo {  /* Estilos para la clase .boton.activo */
+    background-color: rgb(238, 192, 92);    /* Color de fondo para el estado activo */
+    font-weight: bold;              /* Texto en negrita para el estado activo */
+}  
+
+#footer {  /* Estilos para el id #footer */
+    display: flex;                  /* Habilita Flexbox */
+    flex-direction: row;            /* Elementos en fila */
+    justify-content: center;        /* Centra el contenido horizontalmente */
+    align-content: center;          /* Centra las líneas de contenido */
+}  
+
+
+/* PAGINA PRINCIPAL - INDEX.HTML */
+
+.contenedor-indice {                /* La parte central de la pagina dividida en 3 columnas */
+    display: flex;                  /* Cómo se muestra el elemento (bloque, flex, etc.) */
+    flex-direction: row;            /* Dirección de los elementos en flex (fila o columna) */
+    align-items: flex-start;        /* Alinea el contenido en el eje cruzado */
+    margin-top: 150px; /* deja espacio igual a la altura del header */
+}  
+
+.foto-indice {                      /* La columna de la izquierda con la foto de los libros */
+    flex: 0 1 10%;                  /* No crece, se puede encoger, ancho base del 15% */
+    flex-direction: column;         /* Organiza el contenido en columna */
+    min-width: 0;                   /* Anchura mínima */
+}  
+.foto-indice img {                  /* La propia foto de los libros */
+    width: 90%;                     /* Ancho del elemento */
+    object-fit: scale-down;         /* Se adapta sin deformarse */
+    border-radius: 25px;            /* Esquinas redondeadas */
+}  
+
+.presentacion-indice {  /* Estilos para la clase .presentacion-indice */
+    flex: 0 1 60%;                  /* No crece, se puede encoger, ancho base del 60% */
+    background-color: rgb(243, 237, 230); /* Color de fondo */
+    padding: 15px;                  /* Relleno interior (Bordes interiores) */
+    flex-direction: column;         /* Dirección de los elementos en flex (fila o columna) */
+    text-align: center;             /* Alineación del texto */
+    border-radius: 25px;            /* Redondea las esquinas */
+    font-size: 1em;                 /* Tamaño de la letra */
+    min-width: 0;                   /* Anchura mínima */
+    margin-right: 25px;             /* Margen derecho */
+}  
+
+.presentacion {  /* Estilos para la clase .presentacion */
+    padding: 20px;                  /* Relleno interior */
+    font-size: 1.5em;               /* Tamaño de fuente muy grande */
+    font-style: italic;             /* Texto en cursiva */
+    align-items:flex-start;         /* Alinea los ítems al inicio (relevante en flex/grid) */
+    height: 100%;                   /* Altura al 100% del contenedor */
+}  
+
+.categorias-indice {  /* Estilos para la clase .categorias-indice */
+    flex: 0 1 25%;                  /* No crece, se puede encoger, ancho base del 25% */
+    min-width: 0;                   /* Anchura mínima */
+    max-width: 25%;                 /* Anchura maxima */
+    background-color: #f7f7f7;    /* Color de fondo */
+    text-align: center;             /* Centra el texto */
+    flex-direction: column;         /* Organiza el contenido en columna */
+    object-fit:fill;                /* Rellena el contenedor, puede deformar la imagen */
+    border-radius: 25px;            /* Esquinas redondeadas */
+}  
+
+.categorias-indice .bloques_indice {  /* Estilos para la clase .categorias-indice .bloques_indice */
+    display: grid;                  /* Usa grid layout */
+    grid-template-columns: repeat(auto-fit, minmax(160px, 2fr));   /* Dos columnas hasta un minimo de tamaño, luego 1 */
+    gap: 15px;                      /* Espacio entre elementos */
+    justify-items: center;          /* Centra las imágenes dentro de su celda */
+    align-items: start;             /* Alinea arriba */
+    padding: 15px;                  /* Relleno interno */
+    box-sizing: border-box;         /* Cómo se calcula el ancho/alto (incluye borde y padding) */
+}  
+.categorias-indice .bloques_indice img {  /* Estilos para la clase .categorias-indice .bloques_indice img */
+    width: 100%;                    /* Ocupa todo el ancho disponible */
+    aspect-ratio: 1/1;              /* Mantiene formato cuadrado */
+    object-fit: cover;              /* Cubre el cuadro sin deformarse */
+    border-radius: 10px;            /* Esquinas redondeadas */ 
+}  
+
+.bloque:hover {  /* Estilos para la clase .bloque:hover */
+    transition: transform 0.3s ease;/* Efecto suave */
+    transform: scale(1.05);         /* Efecto de zoom al pasar el ratón */
+}  
+
+/* PAGINA CATEGORIAS - CATEGORIAS.HTML */
+
+.lista-categorias {  /* Estilos para la clase .lista-categorias */
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    margin: 3%;
+    margin-top: 150px; /* deja espacio igual a la altura del header */
+}  
+.categoria {  /* Estilos para la clase .categoria */
+    flex: 0 1 20%;                  /* Cada categoría ocupa el 20% del ancho */
+    aspect-ratio: 1/1;              /* Cuadradas */
+    overflow: hidden;               /* Oculta lo que sobresale */
+    border-radius: 10px;            /* Esquinas redondeadas */ 
+    background-color: #f9f9f9;    /* Color del fondo */
+    transition: transform 0.3s ease;/* Transicion suave */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15); /* Sombra */
+    text-align: center;             /* Texto centrado */
+}  
+.categoria:hover {  /* Estilos para la clase .categoria:hover */
+    transform: scale(1.05);         /* Efecto de zoom al pasar el ratón */
+}  
+.categoria img {                    /* Estilos para la clase .categoria img */
+    width: 100%;                    /* Ancho del elemento */
+    height: 100%;                   /* Alto del elemento */
+    object-fit: cover;              /* Cómo encaja una imagen dentro de su contenedor */
+    display: block;                 /* Cómo se muestra el elemento (bloque, flex, etc.) */
+    border-radius: 10px;            /* Redondea las esquinas */
+}  
+.categoria h3 {  /* Estilos para la clase .categoria h3 */
+    margin-top: 8px;                /* Margen superior */
+    font-size: 1rem;                /* Tamaño de la letra */
+    font-weight: bold;              /* Grosor/negrita de la letra */
+}  
+
+
+/* PAGINA NOTICIAS - NOTICIAS.HTML */
+
+.contenedor-noticias {              /* Estilos para la clase .contenedor-noticias */
+    display: flex;                  /* Habilita Flexbox */
+    flex-direction: column;         /* Dirección de los elementos en flex (fila o columna) */
+    align-items: center;            /* Centra el contenido verticalmente */
+    background-color: rgb(226, 241, 241); /* Color de fondo */
+    margin-top: 150px; /* deja espacio igual a la altura del header */
+}  
+
+.articulos {  /* Estilos para la clase .articulos */
+    flex-direction: column;         /* Organiza el contenido en columna */
+    width: 100%;                    /* Ancho */
+    box-sizing: border-box;         /* El padding y el borde no afectan el ancho */
+    text-align: left;               /* Alinea el texto a la izquierda */
+}  
+.articulos h2, .categorias-articulos h1 {  /* Estilos para la clase .articulos h1, .categorias-articulos h1 */
+    text-align: center;             /* Centra el texto de los encabezados */
+}  
+
+.articulo {  /* Estilos para la clase .articulo */
+    padding: 20px;                  /* Relleno */
+    margin: 15px;                   /* Margen exterior */
+    font-size:medium;               /* Tamaño de fuente medio */
+    font-style: italic;             /* Texto en cursiva */
+    background: linear-gradient(to bottom right, rgb(255, 255, 255), rgb(192, 212, 202));   /* Degradado de fondo */
+    border: solid 1px black;      /* Borde negro */
+    font-weight:500;                /* Peso de la fuente */
+    height: 120px;                  /* Altura fija */
+}  
+
+.boton-noticia {  /* Estilos para la clase .boton-noticia */
+    background-color: rgb(255, 255, 255); /* Fondo blanco */
+    color: black;                 /* Texto negro */
+    border: 2px solid rgb(0, 0, 0);     /* Borde negro */
+    border-radius: 5px;             /* Esquinas redondeadas */
+    cursor: pointer;                /* Cambia la flecha por una mano */
+    transition: 0.3s;               /* Transición lenta para efectos */
+    font-size: 1em;                 /* Tamaño de fuente grande */
+    padding: 2px;                   /* Relleno interior */
+}  
+
+.boton-noticia:hover {  /* Estilos para la clase .boton-noticia:hover */
+    background-color: rgb(213, 185, 240);   /* Color de fondo al pasar el ratón */
+    transform: scale(1.05);         /* Efecto de zoom ligero al pasar el ratón */
+}  
+
+/* PAGINA CONTACTO - CONTACTO.HTML */
+
+.contenedor-contacto {              /* Estilos para la clase .contenedor-contacto */
+    display: flex;                  /* Cómo se muestra el elemento (bloque, flex, etc.) */
+    flex-direction: row;            /* Dirección de los elementos en flex (fila o columna) */
+    align-items: flex-start;        /* Alinea el contenido en el eje cruzado */
+    margin-top: 150px; /* deja espacio igual a la altura del header */
+}  
+
+.contenedor-formulario {            /* Estilos para la clase .contenedor-formulario */
+    flex: 1 1 90%;                  /* Reglas de crecimiento/encogimiento y base en flex */
+    flex-direction: column;         /* Organiza el contenido en columna */
+    justify-items: center;          /* Alinea los ítems justificados al centro */
+    align-items: center;            /* Centra el contenido horizontalmente */
+    margin: 20px 0;                 /* Margen vertical */
+    gap: 20px;                      /* Espacio entre elementos */
+    width: 90%;                     /* Ancho */
+    height: 50%;                    /* Altura */
+    box-sizing: border-box;         /* El padding y el borde no afectan el ancho */
+    background-color: #f7f7f7;    /* Color de fondo claro para el formulario */
+    border: none;                   /* Sin borde */
+    border-radius: 30px;            /* Esquinas redondeadas */
+    padding: 10px 0 30px 0;         /* Relleno */
+    box-sizing: border-box;         /* El padding y el borde no aumentan el ancho total */
+}  
+.formulario {  /* Estilos para la clase .formulario */
+    display: flex;                  /* Cómo se muestra el elemento (bloque, flex, etc.) */
+    flex-direction: column;         /* Organiza el contenido en columna */
+    margin: 20px;                   /* Margen exterior */
+    padding: 20px;                  /* Relleno interior */
+    border-radius: 20px;            /* Esquinas redondeadas */
+    align-content: center;          /* Centra las líneas de contenido */
+    justify-content: center;        /* Centra el contenido verticalmente */
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;   /* Familia de fuente */
+    font-size: larger;              /* Tamaño de fuente grande */
+    background: linear-gradient(to bottom right, rgb(230, 238, 228), rgb(227, 234, 248));   /* Degradado de fondo */
+
+}  
+.contenedor-redes {  /* Estilos para la clase .contenedor-redes */
+    flex-direction: column;         /* Dirección de los elementos en flex (fila o columna) */
+    flex: 1 1 5%;                   /* Reglas de crecimiento/encogimiento y base en flex */
+    gap: 15px;                      /* Espacio entre elementos */
+    justify-items: center;          /* Centra las imágenes dentro de su celda */
+    text-align: center;             /* Alineación del texto */
+    padding: 15px;                  /* Relleno interno */
+    box-sizing: border-box;         /* Cómo se calcula el ancho/alto (incluye borde y padding) */
+}  
+
+.contenedor-categorias { /* Parte central de la pagina que tiene en linea 4 categorias */
+    display: flex;                  /* Cómo se muestra el elemento (bloque, flex, etc.) */
+    flex-direction: row;            /* Dirección de los elementos en flex (fila o columna) */
+    align-items: center;            /* Alinea el contenido en el eje cruzado */
+    margin-top: 20px;               /* Margen superior */
+    text-align: center;             /* Alineación del texto */
+}  
+
+.contenedor-redes img {  /* Estilos para la clase .contenedor-redes img */
+    width: 60px;                    /* Ancho del elemento */
+    height: 60px;                   /* Alto del elemento */
+    aspect-ratio: 1/1;              /* Mantiene formato cuadrado */
+    object-fit: contain;            /* Cubre el cuadro sin deformarse */
+    border-radius: 10px;            /* Esquinas redondeadas */ 
+}  
+
+.contenedor-redes img:hover {  /* Estilos para la clase .contenedor-redes img:hover */
+    transition: transform 0.3s ease;  /* Efecto suave */
+    transform: scale(1.25);         /* Efecto de zoom al pasar el ratón */
+    cursor: pointer;                /* Tipo de cursor al pasar por encima */
+}  
+
+/* PAGINA DE UNA NOTICIA - NOTICIAx.HTML */
+
+.contenedor-noticia {               /* Estilos para la clase .contenedor-noticia */
+    display: flex;                  /* Cómo se muestra el elemento (bloque, flex, etc.) */
+    flex-direction: column;         /* título arriba, contenido debajo */
+    align-items: center;            /* Alinea el contenido en el eje cruzado */
+    width: 90%;                     /* Ancho del elemento */
+    margin: 40px auto;              /* Margen exterior */
+    box-sizing: border-box;         /* Cómo se calcula el ancho/alto (incluye borde y padding) */
+    margin-top: 150px; /* deja espacio igual a la altura del header */    
+}  
+
+.titulo-noticia {                   /* Estilos para la clase .titulo-noticia */
+    text-align: center;             /* Alineación del texto */
+    margin-bottom: 30px;            /* Margen inferior */
+}  
+
+.noticia {  /* Estilos para la clase .noticia */
+    display: flex;                  /* Cómo se muestra el elemento (bloque, flex, etc.) */
+    flex-direction: row;            /* imagen y texto en una fila */
+    justify-content: space-between; /* Alinea el contenido en el eje principal */
+    align-items: flex-start;        /* Alinea el contenido en el eje cruzado */
+    gap: 25px;                      /* Espacio entre elementos en flex o grid */
+    text-align: left;               /* Alineación del texto */
+    width: 100%;                    /* Ancho del elemento */
+    box-sizing: border-box;         /* Cómo se calcula el ancho/alto (incluye borde y padding) */
+}  
+
+.img-portada {  /* Estilos para la clase .img-portada */
+    flex: 0 1 30%;                  /* ocupa el 30 % */
+    box-sizing: border-box;         /* Cómo se calcula el ancho/alto (incluye borde y padding) */
+}  
+
+.img-portada img { /* Estilos para la clase .img-portada img */
+    width: 100%;                    /* Ancho del elemento */
+    height: auto;                   /* Alto del elemento */
+    border-radius: 10px;            /* Redondea las esquinas */
+    display: block;                 /* Cómo se muestra el elemento (bloque, flex, etc.) */
+}  
+
+.texto-libro {  /* Estilos para la clase .texto-libro */
+    flex: 0 1 70%;                  /* ocupa el 70 % restante */
+    font-size: 1.1em;               /* Tamaño de la letra */
+    line-height: 1.6;               /* Altura de línea del texto */
+    box-sizing: border-box;         /* Cómo se calcula el ancho/alto (incluye borde y padding) */
+}  
+
+/* PAGINA DE UN LIBRO - LIBROx.HTML */
+
+.contenedor-libro {                 /* Estilos para la clase .contenedor-libro */
+    display: flex;                  /* Cómo se muestra el elemento (bloque, flex, etc.) */
+    flex-direction: row;            /* título arriba, contenido debajo */
+    align-items: center;            /* Alinea el contenido en el eje cruzado */
+    width: 90%;                     /* Ancho del elemento */
+    margin: 40px auto;              /* Margen exterior */
+    box-sizing: border-box;         /* Cómo se calcula el ancho/alto (incluye borde y padding) */
+    margin-top: 160px;              /* deja espacio igual a la altura del header */
+    font-size: 1.8em;               /* tamaño de texto relativo */
+    font-style: oblique;            /* letra cursiva */
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: justify;            /* texto justificado */
+    line-height: 1.2;               /* interlineado */
+} 
+
+.titulo-libro {  /* Estilos para la clase .titulo-libro */
+    flex-direction: column;         /* Dirección de los elementos en flex (fila o columna) */
+    text-align: center;             /* Alineación del texto */
+}  
+
+.libro {  /* Estilos para la clase .libro */
+    display: flex;                  /* Cómo se muestra el elemento (bloque, flex, etc.) */
+    flex-direction: column;         /* título arriba, contenido debajo */
+    align-items: center;            /* Alinea el contenido en el eje cruzado */
+    width: 90%;                     /* Ancho del elemento */
+    margin: 40px auto;              /* Margen exterior */
+    box-sizing: border-box;         /* Cómo se calcula el ancho/alto (incluye borde y padding) */
+ }  
+
+.texto-con-imagen img {
+    float: left;                    /* Hace que el texto fluya alrededor */
+    margin: 10px 20px 10px 0;       /* Espaciado para que el texto no se pegue a la imagen */
+    max-height: 350px;              /* Tamaño ajustado a tu diseño */
+    border-radius: 8px;             /* Bordes redondeados, opcional */
+}
+
+.texto-con-imagen h2 {
+    text-align: center;             /* texto centrado */
+}
+
+/* PAGINA LISTADO DE LIBROS DE CATEGORIA - LISTA1.HTML */
+
+.contenedor-lista { /* Estilos para la clase .contenedor-lista */
+    display: flex;                  /* Cómo se muestra el elemento (bloque, flex, etc.) */
+    flex-direction: column;         /* título arriba, contenido debajo */
+    align-items: center;            /* Alinea el contenido en el eje cruzado */
+    width: 90%;                     /* Ancho del elemento */
+    margin: 40px auto;              /* Margen exterior */
+    box-sizing: border-box;         /* Cómo se calcula el ancho/alto (incluye borde y padding) */
+    padding: 30px;                  /* Relleno interior */
+    margin-top: 150px; /* deja espacio igual a la altura del header */
+}  
+
+.contenedor-lista h2 {  /* Estilos para la clase .contenedor-lista h1 */
+    margin: 30px;                   /* Margen exterior */
+    text-align: center;             /* Alineación del texto */
+}  
+
+.nolink {  /* Estilos para la clase .boton */
+    flex-wrap: wrap;
+    background-color: rgb(255, 255, 255); /* Fondo blanco */
+    color: black;                 /* Texto negro */
+    border: 2px solid rgb(0, 0, 0);     /* Borde negro */
+    border-radius: 5px;             /* Esquinas redondeadas */
+    cursor: pointer;                /* Cambia la flecha por una mano */
+    transition: 0.3s;               /* Transición lenta para efectos */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;   /* Familia de fuente */
+    font-size: 1.5em;               /* Tamaño de fuente grande */
+    padding: 10px;                  /* Relleno interior */
+    margin: 0 30px 0 30px;          /* Margen horizontal */
+}  
+
+.nolink:hover {  /* Estilos para la clase .boton:hover */
+    background-color: rgb(233, 35, 35);   /* Color de fondo al pasar el ratón */
+    transform: scale(1.05);         /* Efecto de zoom ligero al pasar el ratón */
+} 
